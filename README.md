@@ -61,4 +61,4 @@ This public edition contains selected analysis code. Source records, local conne
 
 This archive contains the report layout and field bindings. It excludes the semantic model, imported data, external images and custom branding. To render the visuals in Power BI Desktop, extract the archive and place a compatible model in a sibling folder named `food-quality.SemanticModel`. Open `definition.pbir` inside the report folder. The layout alone cannot display live values.
 
-[View Mohamed Magdy’s portfolio](https://github.com/mohamedmagdyda-bot)
+[View Mohamed Magdy’s portfolio](https://github.com/MohamedMagdy-MMD)
