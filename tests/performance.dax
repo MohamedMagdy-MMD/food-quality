@@ -1,0 +1,1 @@
+EVALUATE SUMMARIZECOLUMNS(Family[FoodGroup],"Rows",[Records],"Share",[DE share],"Triage",[Trace queue])

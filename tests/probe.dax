@@ -1,0 +1,1 @@
+EVALUATE ROW("Token",MAX(Metrics[Anchor]),"Rows",[Records])

@@ -1,0 +1,725 @@
+EVALUATE ROW("Context","All","v0",[Records],"v1",[Scored],"v2",[D or E],"v3",[Full panels],"v4",[Ingredients],"v5",[Allergen entries],"v6",[Traces],"v7",[Named],"v8",[Branded],"v9",[Quantity],"v10",[Unscored],"v11",[Missing ingredients],"v12",[Panel gaps],"v13",[Grade coverage],"v14",[Panel coverage],"v15",[Ingredient rate],"v16",[Allergen rate],"v17",[Trace rate],"v18",[Brand presence],"v19",[Quantity rate],"v20",[Name rate],"v21",[DE share],"v22",[Sugar g],"v23",[Sugar g base],"v24",[Salt g],"v25",[Salt g base],"v26",[Sat fat g],"v27",[Sat fat g base],"v28",[Fat g],"v29",[Fat g base],"v30",[Protein g],"v31",[Protein g base],"v32",[Carbs g],"v33",[Carbs g base],"v34",[Trace queue],"v35",[Invalid rows],"v36",[Unscored gaps],"v37",[With additives],"v38",[Known family],"v39",[Additive base],"v40",[Additive rate],"v41",[Classified rate],"v42",[Gap among unscored],"v43",[Benchmark])
+~
+EVALUATE CALCULATETABLE(ROW("Context","Sugary snacks","v0",[Records],"v1",[Scored],"v2",[D or E],"v3",[Full panels],"v4",[Ingredients],"v5",[Allergen entries],"v6",[Traces],"v7",[Named],"v8",[Branded],"v9",[Quantity],"v10",[Unscored],"v11",[Missing ingredients],"v12",[Panel gaps],"v13",[Grade coverage],"v14",[Panel coverage],"v15",[Ingredient rate],"v16",[Allergen rate],"v17",[Trace rate],"v18",[Brand presence],"v19",[Quantity rate],"v20",[Name rate],"v21",[DE share],"v22",[Sugar g],"v23",[Sugar g base],"v24",[Salt g],"v25",[Salt g base],"v26",[Sat fat g],"v27",[Sat fat g base],"v28",[Fat g],"v29",[Fat g base],"v30",[Protein g],"v31",[Protein g base],"v32",[Carbs g],"v33",[Carbs g base],"v34",[Trace queue],"v35",[Invalid rows],"v36",[Unscored gaps],"v37",[With additives],"v38",[Known family],"v39",[Additive base],"v40",[Additive rate],"v41",[Classified rate],"v42",[Gap among unscored],"v43",[Benchmark]),'Family'[FoodGroup]="Sugary snacks")
+~
+EVALUATE CALCULATETABLE(ROW("Context","France","v0",[Records],"v1",[Scored],"v2",[D or E],"v3",[Full panels],"v4",[Ingredients],"v5",[Allergen entries],"v6",[Traces],"v7",[Named],"v8",[Branded],"v9",[Quantity],"v10",[Unscored],"v11",[Missing ingredients],"v12",[Panel gaps],"v13",[Grade coverage],"v14",[Panel coverage],"v15",[Ingredient rate],"v16",[Allergen rate],"v17",[Trace rate],"v18",[Brand presence],"v19",[Quantity rate],"v20",[Name rate],"v21",[DE share],"v22",[Sugar g],"v23",[Sugar g base],"v24",[Salt g],"v25",[Salt g base],"v26",[Sat fat g],"v27",[Sat fat g base],"v28",[Fat g],"v29",[Fat g base],"v30",[Protein g],"v31",[Protein g base],"v32",[Carbs g],"v33",[Carbs g base],"v34",[Trace queue],"v35",[Invalid rows],"v36",[Unscored gaps],"v37",[With additives],"v38",[Known family],"v39",[Additive base],"v40",[Additive rate],"v41",[Classified rate],"v42",[Gap among unscored],"v43",[Benchmark]),'Market'[MarketName]="France")
+~
+EVALUATE CALCULATETABLE(ROW("Context","D","v0",[Records],"v1",[Scored],"v2",[D or E],"v3",[Full panels],"v4",[Ingredients],"v5",[Allergen entries],"v6",[Traces],"v7",[Named],"v8",[Branded],"v9",[Quantity],"v10",[Unscored],"v11",[Missing ingredients],"v12",[Panel gaps],"v13",[Grade coverage],"v14",[Panel coverage],"v15",[Ingredient rate],"v16",[Allergen rate],"v17",[Trace rate],"v18",[Brand presence],"v19",[Quantity rate],"v20",[Name rate],"v21",[DE share],"v22",[Sugar g],"v23",[Sugar g base],"v24",[Salt g],"v25",[Salt g base],"v26",[Sat fat g],"v27",[Sat fat g base],"v28",[Fat g],"v29",[Fat g base],"v30",[Protein g],"v31",[Protein g base],"v32",[Carbs g],"v33",[Carbs g base],"v34",[Trace queue],"v35",[Invalid rows],"v36",[Unscored gaps],"v37",[With additives],"v38",[Known family],"v39",[Additive base],"v40",[Additive rate],"v41",[Classified rate],"v42",[Gap among unscored],"v43",[Benchmark]),'Grade'[Band]="D")
+~
+EVALUATE CALCULATETABLE(ROW("Context","Complete","v0",[Records],"v1",[Scored],"v2",[D or E],"v3",[Full panels],"v4",[Ingredients],"v5",[Allergen entries],"v6",[Traces],"v7",[Named],"v8",[Branded],"v9",[Quantity],"v10",[Unscored],"v11",[Missing ingredients],"v12",[Panel gaps],"v13",[Grade coverage],"v14",[Panel coverage],"v15",[Ingredient rate],"v16",[Allergen rate],"v17",[Trace rate],"v18",[Brand presence],"v19",[Quantity rate],"v20",[Name rate],"v21",[DE share],"v22",[Sugar g],"v23",[Sugar g base],"v24",[Salt g],"v25",[Salt g base],"v26",[Sat fat g],"v27",[Sat fat g base],"v28",[Fat g],"v29",[Fat g base],"v30",[Protein g],"v31",[Protein g base],"v32",[Carbs g],"v33",[Carbs g base],"v34",[Trace queue],"v35",[Invalid rows],"v36",[Unscored gaps],"v37",[With additives],"v38",[Known family],"v39",[Additive base],"v40",[Additive rate],"v41",[Classified rate],"v42",[Gap among unscored],"v43",[Benchmark]),'Panel'[PanelState]="Complete")
+~
+EVALUATE CALCULATETABLE(ROW("Context","Ingredients only","v0",[Records],"v1",[Scored],"v2",[D or E],"v3",[Full panels],"v4",[Ingredients],"v5",[Allergen entries],"v6",[Traces],"v7",[Named],"v8",[Branded],"v9",[Quantity],"v10",[Unscored],"v11",[Missing ingredients],"v12",[Panel gaps],"v13",[Grade coverage],"v14",[Panel coverage],"v15",[Ingredient rate],"v16",[Allergen rate],"v17",[Trace rate],"v18",[Brand presence],"v19",[Quantity rate],"v20",[Name rate],"v21",[DE share],"v22",[Sugar g],"v23",[Sugar g base],"v24",[Salt g],"v25",[Salt g base],"v26",[Sat fat g],"v27",[Sat fat g base],"v28",[Fat g],"v29",[Fat g base],"v30",[Protein g],"v31",[Protein g base],"v32",[Carbs g],"v33",[Carbs g base],"v34",[Trace queue],"v35",[Invalid rows],"v36",[Unscored gaps],"v37",[With additives],"v38",[Known family],"v39",[Additive base],"v40",[Additive rate],"v41",[Classified rate],"v42",[Gap among unscored],"v43",[Benchmark]),'LabelState'[Coverage]="Ingredients only")
+~
+EVALUATE CALCULATETABLE(ROW("Context","Carrefour","v0",[Records],"v1",[Scored],"v2",[D or E],"v3",[Full panels],"v4",[Ingredients],"v5",[Allergen entries],"v6",[Traces],"v7",[Named],"v8",[Branded],"v9",[Quantity],"v10",[Unscored],"v11",[Missing ingredients],"v12",[Panel gaps],"v13",[Grade coverage],"v14",[Panel coverage],"v15",[Ingredient rate],"v16",[Allergen rate],"v17",[Trace rate],"v18",[Brand presence],"v19",[Quantity rate],"v20",[Name rate],"v21",[DE share],"v22",[Sugar g],"v23",[Sugar g base],"v24",[Salt g],"v25",[Salt g base],"v26",[Sat fat g],"v27",[Sat fat g base],"v28",[Fat g],"v29",[Fat g base],"v30",[Protein g],"v31",[Protein g base],"v32",[Carbs g],"v33",[Carbs g base],"v34",[Trace queue],"v35",[Invalid rows],"v36",[Unscored gaps],"v37",[With additives],"v38",[Known family],"v39",[Additive base],"v40",[Additive rate],"v41",[Classified rate],"v42",[Gap among unscored],"v43",[Benchmark]),'Brand'[BrandName]="Carrefour")
+~
+EVALUATE CALCULATETABLE(ROW("Context","Market0","v0",[Market rows],"v1",[Market base],"v2",[Market coverage],"v3",[Market rate],"v4",[Market gap],"v5",[Market ingredients]),'Market'[MarketName]="United States" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Market1","v0",[Market rows],"v1",[Market base],"v2",[Market coverage],"v3",[Market rate],"v4",[Market gap],"v5",[Market ingredients]),'Market'[MarketName]="France" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Market2","v0",[Market rows],"v1",[Market base],"v2",[Market coverage],"v3",[Market rate],"v4",[Market gap],"v5",[Market ingredients]),'Market'[MarketName]="Switzerland" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Market3","v0",[Market rows],"v1",[Market base],"v2",[Market coverage],"v3",[Market rate],"v4",[Market gap],"v5",[Market ingredients]),'Market'[MarketName]="Germany" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Market4","v0",[Market rows],"v1",[Market base],"v2",[Market coverage],"v3",[Market rate],"v4",[Market gap],"v5",[Market ingredients]),'Market'[MarketName]="Spain" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Market5","v0",[Market rows],"v1",[Market base],"v2",[Market coverage],"v3",[Market rate],"v4",[Market gap],"v5",[Market ingredients]),'Market'[MarketName]="United Kingdom" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Market6","v0",[Market rows],"v1",[Market base],"v2",[Market coverage],"v3",[Market rate],"v4",[Market gap],"v5",[Market ingredients]),'Market'[MarketName]="Belgium" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Market7","v0",[Market rows],"v1",[Market base],"v2",[Market coverage],"v3",[Market rate],"v4",[Market gap],"v5",[Market ingredients]),'Market'[MarketName]="Australia" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Market8","v0",[Market rows],"v1",[Market base],"v2",[Market coverage],"v3",[Market rate],"v4",[Market gap],"v5",[Market ingredients]),'Market'[MarketName]="Italy" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Market9","v0",[Market rows],"v1",[Market base],"v2",[Market coverage],"v3",[Market rate],"v4",[Market gap],"v5",[Market ingredients]),'Market'[MarketName]="Portugal" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Market10","v0",[Market rows],"v1",[Market base],"v2",[Market coverage],"v3",[Market rate],"v4",[Market gap],"v5",[Market ingredients]),'Market'[MarketName]="Sweden" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Market11","v0",[Market rows],"v1",[Market base],"v2",[Market coverage],"v3",[Market rate],"v4",[Market gap],"v5",[Market ingredients]),'Market'[MarketName]="Netherlands" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Market12","v0",[Market rows],"v1",[Market base],"v2",[Market coverage],"v3",[Market rate],"v4",[Market gap],"v5",[Market ingredients]),'Market'[MarketName]="Serbia" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Market13","v0",[Market rows],"v1",[Market base],"v2",[Market coverage],"v3",[Market rate],"v4",[Market gap],"v5",[Market ingredients]),'Market'[MarketName]="Canada" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Market14","v0",[Market rows],"v1",[Market base],"v2",[Market coverage],"v3",[Market rate],"v4",[Market gap],"v5",[Market ingredients]),'Market'[MarketName]="Hungary" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Market omitted","v0",[Market rows],"v1",[Market base],"v2",[Market coverage],"v3",[Market rate],"v4",[Market gap],"v5",[Market ingredients]),'Market'[MarketName]="Unspecified" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand0","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Carrefour" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand1","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Auchan" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand2","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="U" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand3","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Casino" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand4","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Meijer" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand5","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Leader Price" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand6","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Kroger" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand7","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Great Value" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand8","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Cora" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand9","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Nestle" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand10","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Ahold" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand11","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Spartan" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand12","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Picard" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand13","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Weis" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand14","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Roundy S" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand15","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Food Lion" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand16","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Shoprite" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand17","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Target Stores" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand18","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="365 Everyday Value" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand19","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Whole Foods Market" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand20","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Monoprix" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand21","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Food Club" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand22","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Giant Eagle" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand23","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Harris Teeter" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand24","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Hy Vee" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand25","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Wegmans" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand26","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Coop" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand27","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Fleury Michon" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand28","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Essential Everyday" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand29","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Market Pantry" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand30","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Hannaford" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand31","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Sans Marque" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand32","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Goya" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand33","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Schnucks" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand34","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Weis Quality" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand35","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Lindt" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand36","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Dia" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand37","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Migros" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand38","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Franprix" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand39","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Netto" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand40","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Trader Joe S" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand41","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Danone" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand42","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="La Vie Claire" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand43","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Tops" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand44","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Alnatura" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand45","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Giant" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand46","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Delhaize" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand47","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Knorr" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand48","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Big Y" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand49","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Belle France" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand50","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Marks Spencer" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand51","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Brookshire S" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand52","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Fresh Easy" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand53","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Lu" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand54","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Yoplait" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand55","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Paturages" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand56","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Winn Dixie" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand57","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Clover Valley" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand58","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Haribo" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand59","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Herta" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand60","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Chabrior" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand61","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Key Food" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand62","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Barilla" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand63","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Hacendado" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand64","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Nice" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand65","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Southern Home" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand66","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Kellogg S" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand67","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Andros" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand68","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Raley S" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand69","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Gold Emblem" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand70","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Dannon" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand71","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Valu Time" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand72","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Western Family" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand73","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Hormel" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand74","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Signature Kitchens" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand75","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Panzani" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand76","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Wal Mart Stores Inc" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand77","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Bonduelle" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand78","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Jardin Bio" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand79","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Monique Ranou" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand80","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Milka" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand81","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Carrefour Bio" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand82","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Archer Farms" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand83","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Bio Village" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand84","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Bjorg" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand85","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Primeal" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand86","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Del Monte" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand87","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Marque Repere" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand88","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Thiriet" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand89","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Lowes Foods" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand90","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Bonne Maman" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand91","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Saint Eloi" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand92","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Bonneterre" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand93","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Milbona" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand94","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Winco Foods" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand95","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Nos Regions Ont Du Talent" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand96","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Wild Harvest" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand97","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Bob S Red Mill" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand98","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Boni" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand99","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Materne" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand100","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Shurfine" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand101","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="M Classic" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand102","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Russell Stover" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand103","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Bledina" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand104","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Amy S" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand105","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Dole" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand106","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Blue Bunny" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand107","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Private Selection" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand108","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="President" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand109","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Lustucru" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand110","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Simply Balanced" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand111","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Bouton D Or" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand112","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="The Bakery" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand113","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Eco" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand114","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Reflets De France" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand115","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Family Gourmet" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand116","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Utz" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand117","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Tillamook" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand118","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="H E B" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand119","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="The Hain Celestial Group Inc" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand120","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Paquito" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand121","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Delisse" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand122","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Snyder S Of Hanover" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand123","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Daily Chef" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand124","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Full Circle" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand125","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Coca Cola" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand126","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Itineraire Des Saveurs" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand127","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Findus" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand128","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="U Bio" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand129","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Hipp" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand130","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Kings" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand131","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Dr Oetker" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand132","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Heinz" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand133","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Meijer Inc" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand134","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Signature" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand135","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Gerble" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand136","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Our Family" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand137","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Lay S" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand138","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Sodebo" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand139","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Jell O" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand140","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Lipton" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand141","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Kettle" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand142","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Roland" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand143","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Tropicana" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand144","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Safeway Inc" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand145","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="The Fresh Market" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand146","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Jennie O" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand147","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="P Tit Deli" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand148","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Pacific" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand149","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Monoprix Gourmet" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand150","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Crystal Farms" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand151","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Migros Bio" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand152","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Lance" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand153","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Sainsbury S" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand154","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Winny" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand155","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Tesco" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand156","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="U Saveurs" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand157","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Deluxe" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand158","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="The Kroger Co" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand159","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Notre Jardin" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand160","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="M Budget" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand161","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Gut Gunstig" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand162","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Vico" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand163","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Laura Lynn" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand164","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Price Chopper" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand165","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Charal" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand166","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Wellsley Farms" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand167","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Springfield" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand168","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Grand Jury" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand169","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Bush S Best" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand170","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Kinder" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand171","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Clif" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand172","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Le Gaulois" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand173","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Birds Eye" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand174","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Cote D Or" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand175","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Publix" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand176","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Delallo" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand177","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Dean S" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand178","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Food Town Stores Inc" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand179","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="D Aucy" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand180","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Anna S Best" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand181","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Danival" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand182","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Marketside" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand183","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Markal" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand184","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Lucerne" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand185","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Ferrero" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand186","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Arizona" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand187","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Marie" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand188","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Frey" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand189","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Iga" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand190","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="O Organics" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand191","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Maggi" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand192","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Wish Bone" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand193","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Weis Markets Inc" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand194","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Taste Of Inspirations" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand195","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Lunds Byerlys" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand196","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Liebig" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand197","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="My Essentials" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand198","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Johnvince Foods" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand199","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Hy Vee Inc" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand200","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Tastykake" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand201","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Stater Bros" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand202","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Tipiak" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand203","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Simple Truth Organic" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand204","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Produits Blancs" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand205","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Les Croises" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand206","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Aldi Benner Company" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand207","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Marzetti" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand208","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Amora" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand209","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Lima" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand210","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Ghirardelli Chocolate" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand211","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Nature S Harvest" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand212","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Newman S Own" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand213","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Cereal Bio" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand214","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Ht Traders" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand215","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Dierbergs" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand216","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Sam S Choice" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand217","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Moulin Des Moines" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand218","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Sargento" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand219","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Top Budget" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand220","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Bien Vu" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand221","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Markets Of Meijer" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand222","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Tradilege" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand223","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Herr S" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand224","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Cote Table" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand225","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Fisher" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand226","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Sondey" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand227","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Organic Valley" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand228","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Chobani" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand229","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Duncan Hines" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand230","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Stonewall Kitchen" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand231","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Harmons" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand232","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Giant Eagle Inc" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand233","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Naturaplan" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand234","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Kind" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand235","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Carrefour Discount" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand236","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Hema" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand237","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="M S" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand238","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="The Moran Group Incorporated" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand239","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Frito Lay Company" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand240","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="The Pictsweet Company" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand241","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Bumble Bee" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand242","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Little Debbie" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand243","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Rapunzel" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand244","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Daunat" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand245","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Open Nature" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand246","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Labeyrie" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand247","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Coop Naturaplan" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand248","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Dean Foods Company" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand249","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Valued Naturals" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand250","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Hyvee" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand251","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Asda" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand252","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Philadelphia" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand253","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Lucien Georgelin" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand254","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Simply" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand255","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Intermarche" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand256","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Market Basket" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand257","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Silk" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand258","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Good Delish" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand259","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Pouce" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand260","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Taylor Farms" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand261","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Royal" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand262","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Starbucks" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand263","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Babybio" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand264","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Tous Les Jours" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand265","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Leclerc" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand266","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Ben Jerry S" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand267","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Turini" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand268","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Smart Sense" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand269","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Ritter Sport" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand270","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Saupiquet" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand271","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Nature S Path" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand272","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Signature Select" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand273","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Rustica" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand274","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Target Brands Inc" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand275","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Monoprix Bio" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand276","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="St Michel" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand277","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Manischewitz" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand278","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Innocent" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand279","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Jafaden" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand280","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Papa John S Salads Produce" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand281","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Momentum Brands" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand282","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Cadia" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand283","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Kemps" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand284","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Haggen" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand285","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Benenuts" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand286","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Litehouse" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand287","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Elle Vire" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand288","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Fiorini" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand289","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Toque Du Chef" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand290","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Peeps" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand291","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Sojasun" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand292","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Back To Nature" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand293","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Hannaford Bros Co" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand294","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Biocoop" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand295","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Connetable" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand296","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Fresh Easy Llc" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand297","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Myprotein" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand298","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="So Delicious Dairy Free" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand299","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Ja" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand300","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Rochambeau" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand301","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Michelina S" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand302","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Alipende" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand303","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Mom Brands" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand304","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Mars" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand305","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Supervalu Inc" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand306","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Best Choice" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand307","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Darigold" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand308","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Aunt Millie S" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand309","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Lala" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand310","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Schar" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand311","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Hostess" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand312","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Dm Bio" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand313","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Soy" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand314","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Michel Et Augustin" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand315","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Big Win" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand316","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Topco Associates Inc" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand317","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Petit Navire" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand318","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="La Laitiere" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand319","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Hidden Valley" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand320","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Harris Teeter Inc" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand321","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Breyers" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand322","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Teisseire" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand323","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Alpro" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand324","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Schweppes" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand325","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Simply Roundy S" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand326","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Borden" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand327","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Jacquet" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand328","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Le Prix Gagnant" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand329","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Nature Bio" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand330","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Celnat" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand331","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Hanover" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand332","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Pringles" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand333","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Pural" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand334","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Edeka" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand335","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Target Corporation" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand336","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Turkey Hill" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand337","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Mcdonald S" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand338","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Mrs Freshley S" )
+~
+EVALUATE CALCULATETABLE(ROW("Context","Brand omitted","v0",[Brand rows],"v1",[Brand base],"v2",[Brand coverage],"v3",[Brand rate],"v4",[Brand gap],"v5",[Brand ingredients]),'Brand'[BrandName]="Unspecified" )
