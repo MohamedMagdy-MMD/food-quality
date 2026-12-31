@@ -2,7 +2,37 @@
 
 **Mohamed Magdy** · SQL Server · Power BI · DAX
 
-Which products should a reviewer inspect first? The analysis separates missing label information from poor nutrition grades in Open Food Facts and examines where those two issues overlap.
+**More than one in four product records lacked a nutrition grade.**
+
+[![Food quality and label completeness · Overview](previews/overview.png)](previews/overview.png)
+
+<details>
+<summary>Explore nutrition, benchmarking, labelling</summary>
+
+### Nutrition
+
+[![Food quality and label completeness · Nutrition](previews/nutrition.png)](previews/nutrition.png)
+
+### Benchmarking
+
+[![Food quality and label completeness · Benchmarking](previews/benchmarking.png)](previews/benchmarking.png)
+
+### Labelling
+
+[![Food quality and label completeness · Labelling](previews/labelling.png)](previews/labelling.png)
+
+</details>
+
+## Key insights
+
+- Of 356,001 Open Food Facts records, 254,882 had a grade and 101,119 were ungraded. Excluding missing grades changes the population being compared.
+- 2,087 sugary snacks combined a D or E grade with a precautionary text or allergen-field review flag.
+
+## Business impact
+
+Route these records to a joint nutrition and labelling review. Verify the packaging at source and track confirmed corrections. Missing metadata alone cannot establish a safety issue.
+
+---
 
 ## Project files
 
@@ -30,3 +60,5 @@ This public edition contains selected analysis code. Source records, local conne
 [Download the PBIR report definition](power-bi/report-pbir.zip) · 4 report pages · 41 visual definitions
 
 This archive contains the report layout and field bindings. It excludes the semantic model, imported data, external images and custom branding. To render the visuals in Power BI Desktop, extract the archive and place a compatible model in a sibling folder named `food-quality.SemanticModel`. Open `definition.pbir` inside the report folder. The layout alone cannot display live values.
+
+[View Mohamed Magdy’s portfolio](https://github.com/mohamedmagdyda-bot)
