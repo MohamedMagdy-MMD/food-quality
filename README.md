@@ -32,6 +32,14 @@
 
 Route these records to a joint nutrition and labelling review. Verify the packaging at source and track confirmed corrections. Missing metadata alone cannot establish a safety issue.
 
+## Dataset & resources
+
+[Find matching data on Kaggle](https://www.kaggle.com/datasets/openfoodfacts/world-food-facts) · [Power BI layout](power-bi/report-pbir.zip)
+
+Import `en.openfoodfacts.org.products.tsv` with a tab delimiter. The project used 356,001 records, including 101,119 without a grade. Retain those rows when computing coverage.
+
+Select **Download** on Kaggle. Sign-in may be required. This listing is a reference for reproduction. The exact original download version is unconfirmed.
+
 ---
 
 ## Project files
